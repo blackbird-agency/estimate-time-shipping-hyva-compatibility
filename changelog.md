@@ -1,3 +1,9 @@
+## Version 2.1.0
+
+*Release the 2026-11-30*
+
+* **Fix**: Register the inline script for the strict Content Security Policy of the Hyvä Checkout 3 payment pages, so the estimated dates show on the checkout.
+
 ## Version 2.0.0
 
 *Release the 2025-09-15*
